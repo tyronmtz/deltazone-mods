@@ -1,0 +1,800 @@
+{
+  "enabled": true,
+  "mobs": {
+    "spore:protector": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:giant": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:hevoker": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:glow_squid": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:hoglin": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:trader_llama": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:inf_drowned": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:reconstructor": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:warden": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:horse": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:polar_bear": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:phantom": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:hevoker_arm": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:zombified_piglin": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:witch": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:inf_husk": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:stalker": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:llama": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:pig": {
+      "enabled": true,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:husk": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:turtle": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:sheep": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:ender_dragon": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:gorgon": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:cave_spider": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:inquisitor": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:chemist": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:tadpole": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:enderman": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:goat": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:gazenbreacher": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:dolphin": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:vex": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:hivetumor": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:brute": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:spitter": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:vanguard": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:cod": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:griefer": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:nuclea": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:bairn": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:hindenburg": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:knight": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:skeleton": {
+      "enabled": true,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:inf_contruct": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:donkey": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:ravager": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:squid": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:ghast": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:skeleton_horse": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:scamper": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:cow": {
+      "enabled": true,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:piglin_brute": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:creeper": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:bee": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:scavenger": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:plagued": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:illusioner": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:hvindicator": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:mound": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:salmon": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:wendigo": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:howitzer": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:proto": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "dungeonsdelight:rotten_zombie": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:shulker": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:slasher": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:mooshroom": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:stray": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:umarmed": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:verva": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:tentacle": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:drowned": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:rabbit": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:axolotl": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:pillager": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:zoglin": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:claw": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:mephitic": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:inf_human": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:howler": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:grober": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:hollen": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:strider": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:thorn": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:guardian": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:parrot": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:biobloob": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:inf_vindicator": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:jagd": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:wither": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:busser": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:bat": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:wandering_trader": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:inf_evoker": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:wither_skeleton": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:frog": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:vigil": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:gastgaber": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:leviathan": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:delusioner": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:piglin": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:inf_villager": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:leviathan_seg": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:inf_pillager": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:inf_wanderer": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:sieger": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:naiad": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:blaze": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:elder_guardian": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:mule": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:specter": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:sniffer": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:braurei": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:inf_hazmat": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:vindicator": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:zombie_horse": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:volatile": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:camel": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:magma_cube": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:lacerator": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:ogre": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:spider": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:kraken": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:evoker": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:slime": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:bloater": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:inf_witch": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:cat": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:pufferfish": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:inebriater": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:braiomil": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:stahl": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:hohlfresser_seg": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:inf_player": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:fox": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:allay": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:verfall_head": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:hohlfresser": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:tropical_fish": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:gargoyle": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:verfall": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:ocelot": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:silverfish": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:endermite": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:reaper": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:chicken": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:zombie": {
+      "enabled": true,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:inf_diseased_villager": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "dungeonsdelight:monster_yam": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "minecraft:wolf": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:brot": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:arena_tendril": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:panda": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "minecraft:zombie_villager": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 50.0
+    },
+    "spore:saugling": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:leaper": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:conductor": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    },
+    "spore:usurper": {
+      "enabled": false,
+      "speed": 1.0,
+      "range": 40.0
+    }
+  }
+}

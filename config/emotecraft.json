@@ -1,0 +1,55 @@
+{
+  "config_version": 4,
+  "loadbuiltin": true,
+  "quark": false,
+  "dark": false,
+  "oldChooseWheel": false,
+  "perspective": true,
+  "default3rdPersonFront": false,
+  "showicon": true,
+  "enableNSFW": false,
+  "alwaysOpenScreen": false,
+  "debug": true,
+  "validate": false,
+  "validationThreshold": 8.0,
+  "emotesFolderOnLogicalServer": false,
+  "emotesDirectory": "emotes",
+  "autoFixEmoteStop": true,
+  "alwaysValidateEmote": false,
+  "playersafety": true,
+  "stopthreshold": 2980.9573,
+  "yratio": 0.75,
+  "showHiddenConfig": false,
+  "neverRemoveBadIcon": false,
+  "exportBuiltin": false,
+  "hideWarning": false,
+  "fastmenu": {
+    "0": {
+      "0": "0003af68-88ee-4b84-0007-7ac89436d86a",
+      "1": "02da2b2e-d48e-47fd-a485-aa2c6fb78b6a",
+      "2": "1fac5d45-0000-0000-0000-000000000000",
+      "3": "7701bdc2-6350-42c8-8214-bbdb8c174e84",
+      "4": "7f6b5c69-7710-462e-ab47-29754fca996d",
+      "5": "0003de51-0762-76ff-0007-cb2366342e9b",
+      "6": "0003d000-52e9-2513-0007-b3656a25e9d7",
+      "7": "00037063-9ee4-1feb-0007-098751bc385f"
+    },
+    "1": {
+      "0": "00038d59-99b5-c0d9-0007-400f46fcc8a9",
+      "1": "0003eacb-7dce-e4b5-0007-e29e8da00f3d",
+      "2": "00039a77-3b24-2bbb-0007-576927b87fcf",
+      "3": "36321e07-0000-0000-0000-000000000000",
+      "4": "0003e65b-7d4c-fda6-0007-dbe16608f550",
+      "5": "691c6abb-a875-4d56-85f0-ad9776b732b0",
+      "6": "000385b8-b098-c81d-0007-3448daddab75",
+      "7": "071ceef5-ceaf-442b-9fcd-a9d9ae84b29a"
+    },
+    "2": {
+      "2": "6e86b1aa-0000-0000-0000-000000000000",
+      "3": "8f266ce7-0000-0000-0000-000000000000",
+      "4": "28fc1918-0000-0000-0000-000000000000",
+      "5": "bd2840c9-0000-0000-0000-000000000000"
+    }
+  },
+  "keys": {}
+}
