@@ -1909,6 +1909,196 @@
       "path": "config/waystones-common.toml",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/waystones-common.toml",
       "sha1": "a815a7a44b15f6d5dd4ecb6fe3919d80423a1463"
+    },
+    {
+      "path": "emotes/Ankha Dance (Dance) (Multiverse) (Animal Crossing).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Ankha%20Dance%20(Dance)%20(Multiverse)%20(Animal%20Crossing).emotecraft",
+      "sha1": "e6bb8d9418a3ac5647cebd1cbdf2918028b8f82c"
+    },
+    {
+      "path": "emotes/blow kiss.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/blow%20kiss.emotecraft",
+      "sha1": "d7013a2742771c9f73c1d23eb43c5ae6c8e6c89d"
+    },
+    {
+      "path": "emotes/Bored sit.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Bored%20sit.emotecraft",
+      "sha1": "420fd305b17000adf507a2f4862419128e741fa7"
+    },
+    {
+      "path": "emotes/Chillin' out.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Chillin'%20out.emotecraft",
+      "sha1": "95efa3d2fdbb6f0164c135b80c0c419f8f0bc8ea"
+    },
+    {
+      "path": "emotes/cool sit.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/cool%20sit.emotecraft",
+      "sha1": "b1e0ea87f4fcecaffccf19a5e9245dad1f13971b"
+    },
+    {
+      "path": "emotes/Cry.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Cry.emotecraft",
+      "sha1": "e29e79853f881250612e8eef34af45b955b09b62"
+    },
+    {
+      "path": "emotes/Dare (Танец).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Dare%20(%D0%A2%D0%B0%D0%BD%D0%B5%D1%86).emotecraft",
+      "sha1": "e040e41ad2beade79e66a72cf7fac708effb7e96"
+    },
+    {
+      "path": "emotes/disappearing guy.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/disappearing%20guy.emotecraft",
+      "sha1": "5314a70c3f96ac0df2c00d3b105771ff3cab1362"
+    },
+    {
+      "path": "emotes/Drink water like badass.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Drink%20water%20like%20badass.emotecraft",
+      "sha1": "9aefed8be76633e5bd0404b1425e35242ede87f6"
+    },
+    {
+      "path": "emotes/Drunk fall.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Drunk%20fall.emotecraft",
+      "sha1": "f8143795bc5e27ab85ae1cef5ba3f9e0a41dc529"
+    },
+    {
+      "path": "emotes/Feelin's (Full Dance).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Feelin's%20(Full%20Dance).emotecraft",
+      "sha1": "e559e80e3533cdaab02d643b2e348f1a591d08db"
+    },
+    {
+      "path": "emotes/Flight of Superman (Multiverse) (Movement) (DC).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Flight%20of%20Superman%20(Multiverse)%20(Movement)%20(DC).emotecraft",
+      "sha1": "12fd2fd1d20ed200ed31c7b9ca0b2ab150895df5"
+    },
+    {
+      "path": "emotes/Gagnam style.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Gagnam%20style.emotecraft",
+      "sha1": "75327085d4c1cd5988a58cc4bccdae2c3cac0ab3"
+    },
+    {
+      "path": "emotes/gnome.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/gnome.emotecraft",
+      "sha1": "278cd27c4772d8a0e225e3a882fb15556265f7ed"
+    },
+    {
+      "path": "emotes/Hand whirl dance (Dance).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Hand%20whirl%20dance%20(Dance).emotecraft",
+      "sha1": "b553f40d7187dbb7d3258ef214e2789b559b19c2"
+    },
+    {
+      "path": "emotes/Hands behind the back.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Hands%20behind%20the%20back.emotecraft",
+      "sha1": "fc3fb254e65e185af9fc00018087c74dddd6b489"
+    },
+    {
+      "path": "emotes/Hug.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Hug.emotecraft",
+      "sha1": "3f23147ad7b60d982e2658073e178affdb1ce6e3"
+    },
+    {
+      "path": "emotes/Just Dance (Dance).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Just%20Dance%20(Dance).emotecraft",
+      "sha1": "23fa5f05fa19ee433658c99f531be5a7b09aaa25"
+    },
+    {
+      "path": "emotes/Lay on your belly.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Lay%20on%20your%20belly.emotecraft",
+      "sha1": "b6a69e810bae84b2530eb9cbdbd299f7dc416f65"
+    },
+    {
+      "path": "emotes/lean.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/lean.emotecraft",
+      "sha1": "cc7d586102cf2b5a2e35b2c59cfbac0ef144cc67"
+    },
+    {
+      "path": "emotes/Lie with hands behind a head.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Lie%20with%20hands%20behind%20a%20head.emotecraft",
+      "sha1": "8c22beb534dfd91a7653b5557ccd7e7c3727a46b"
+    },
+    {
+      "path": "emotes/Made My Night (Танец).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Made%20My%20Night%20(%D0%A2%D0%B0%D0%BD%D0%B5%D1%86).emotecraft",
+      "sha1": "9f93313603c3332bd676878d4310be63aea724d0"
+    },
+    {
+      "path": "emotes/Miku Live.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Miku%20Live.emotecraft",
+      "sha1": "85d43c3671706e9f475bf66222c60936d106cfc0"
+    },
+    {
+      "path": "emotes/Mysteria (Dance).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Mysteria%20(Dance).emotecraft",
+      "sha1": "75e7be745758ec0827d588232cdbe9af72f92e7d"
+    },
+    {
+      "path": "emotes/Pole dance.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Pole%20dance.emotecraft",
+      "sha1": "a5e412dabf31ec61e2d9307b6fed09287cc25d8c"
+    },
+    {
+      "path": "emotes/Pop Stars (Dance).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Pop%20Stars%20(Dance).emotecraft",
+      "sha1": "940e14a4fd111585c70c27db2fcc70c45b360aeb"
+    },
+    {
+      "path": "emotes/Pose 69 (below).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Pose%2069%20(below).emotecraft",
+      "sha1": "38af02b6bd2b4f21a63ac50d256cc46c619e6859"
+    },
+    {
+      "path": "emotes/Pose 69 (from above).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Pose%2069%20(from%20above).emotecraft",
+      "sha1": "74775e1963650a8aff21328eebd61a38aac84e8f"
+    },
+    {
+      "path": "emotes/Pray.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Pray.emotecraft",
+      "sha1": "e4a6874208abd297775e774122372edc7bbc4b2a"
+    },
+    {
+      "path": "emotes/Rat Dance 1.2.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Rat%20Dance%201.2.emotecraft",
+      "sha1": "52c0abe05f99f27e9e201832720e998d4c0003f5"
+    },
+    {
+      "path": "emotes/Say So (Dance).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Say%20So%20(Dance).emotecraft",
+      "sha1": "85fd4fb310e84605350e2aea849a135e2196afbb"
+    },
+    {
+      "path": "emotes/Shrug your shoulders (Dance).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Shrug%20your%20shoulders%20(Dance).emotecraft",
+      "sha1": "7da9587a34467df4ef178962ea5608257e139116"
+    },
+    {
+      "path": "emotes/Sit Adorably.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Sit%20Adorably.emotecraft",
+      "sha1": "ae020bd8c82407a715fcdc77c6127d61ec671592"
+    },
+    {
+      "path": "emotes/Sobbing.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Sobbing.emotecraft",
+      "sha1": "57118f4c3a4acc9a7d28c38afd20356514373945"
+    },
+    {
+      "path": "emotes/Super shy (Dance).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Super%20shy%20(Dance).emotecraft",
+      "sha1": "4cd46bad4b742f5fe958581d0958ef39ab75db8d"
+    },
+    {
+      "path": "emotes/The Honored One (levitation).emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/The%20Honored%20One%20(levitation).emotecraft",
+      "sha1": "4360617e39a880cbf19922a35ce9e57d38ef09f7"
+    },
+    {
+      "path": "emotes/Twist a gun on a penis.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Twist%20a%20gun%20on%20a%20penis.emotecraft",
+      "sha1": "d1313a4a5253c8966adb559ff92ce76ea2249fcb"
+    },
+    {
+      "path": "emotes/Wave your hand.emotecraft",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Wave%20your%20hand.emotecraft",
+      "sha1": "5fc842ca7d920a78369998dcc5042e2047503b1f"
     }
   ]
 }
