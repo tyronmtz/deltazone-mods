@@ -241,11 +241,6 @@
       "sha1": "24316778c46c06e8d85458693fbe47d674f69fa0"
     },
     {
-      "path": "mods/mcef-forge-2.1.6-1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/mcef-forge-2.1.6-1.20.1.jar",
-      "sha1": "6d9fa1433d509be242d1d74282d02a0fbebde110"
-    },
-    {
       "path": "mods/mcore-1.20.1-1.0.3.0.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/mcore-1.20.1-1.0.3.0.jar",
       "sha1": "9296ede0ee8e975cb7ded4a449d16b76eca8420b"
