@@ -331,6 +331,11 @@
       "sha1": "ba98b9f8c8416c1ad288f89ab75409ac286b2567"
     },
     {
+      "path": "mods/Simple-Helicopter-0.22.48-mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/Simple-Helicopter-0.22.48-mc1.20.1.jar",
+      "sha1": "8bc1b26a881dd35b7acfdf6fc8c55033aab1cf4a"
+    },
+    {
       "path": "mods/simpleonlineradio-7.1.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/simpleonlineradio-7.1.jar",
       "sha1": "5085173407b3a08c712e409233d8f67053a1bfc6"
@@ -564,11 +569,6 @@
       "path": "config/embeddium-mixins.properties",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/embeddium-mixins.properties",
       "sha1": "a729ee50d18cf2204ff9fc33bc21641d55185c88"
-    },
-    {
-      "path": "config/embeddium-options.json",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/embeddium-options.json",
-      "sha1": "1af11bce6926ed9616bad78f46490c1d06a8a75f"
     },
     {
       "path": "config/emotecraft.json",
