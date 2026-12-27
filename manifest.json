@@ -76,6 +76,11 @@
       "sha1": "2e8f6370fb4acae9796705b6e84716c4a398b9c5"
     },
     {
+      "path": "mods/mcef-forge-2.1.6-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/mcef-forge-2.1.6-1.20.1.jar",
+      "sha1": "6d9fa1433d509be242d1d74282d02a0fbebde110"
+    },
+    {
       "path": "mods/modernfix-forge-5.29.2-mc1.20.1.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/modernfix-forge-5.29.2-mc1.20.1.jar",
       "sha1": "aab1c2f3d4b67c8ac28690550038130d65001f13"
@@ -129,6 +134,11 @@
       "path": "mods/voicechat-forge-1.20.1-2.6.28.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/voicechat-forge-1.20.1-2.6.28.jar",
       "sha1": "5ccd65d9bba9a7b1929b3fde704a89c653b7973c"
+    },
+    {
+      "path": "mods/webdisplays-2.0.2-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/webdisplays-2.0.2-1.20.1.jar",
+      "sha1": "f05566e3b898de8542fa7fa79aebd2cff69b89e6"
     },
     {
       "path": "emotes/Ankha Dance (Dance) (Multiverse) (Animal Crossing).emotecraft",
