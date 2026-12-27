@@ -16,6 +16,11 @@
       "sha1": "2be3e1d6f8a6de09377ca23e7e78b36e9c025bc7"
     },
     {
+      "path": "mods/ferritecore-6.0.1-forge.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/ferritecore-6.0.1-forge.jar",
+      "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba"
+    },
+    {
       "path": "mods/framework-forge-1.20.1-0.8.0.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/framework-forge-1.20.1-0.8.0.jar",
       "sha1": "27347879f8760a7bc0b4bd71977abc50e498811c"
@@ -31,6 +36,11 @@
       "sha1": "2e8f6370fb4acae9796705b6e84716c4a398b9c5"
     },
     {
+      "path": "mods/modernfix-forge-5.29.2-mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/modernfix-forge-5.29.2-mc1.20.1.jar",
+      "sha1": "aab1c2f3d4b67c8ac28690550038130d65001f13"
+    },
+    {
       "path": "mods/MRPhone 2 0.9.4 beta.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/MRPhone%202%200.9.4%20beta.jar",
       "sha1": "f91299e7a29ec0c74a3c7583b187d9a46a902e1c"
@@ -44,6 +54,11 @@
       "path": "mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
       "sha1": "ffb68135b88bdbb25224378c76daf922c3f4c322"
+    },
+    {
+      "path": "mods/starlight-1.1.2+forge.1cda73c.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/starlight-1.1.2%2Bforge.1cda73c.jar",
+      "sha1": "a915880c7834a0b0f9f300f0e3053deaa9a3205a"
     },
     {
       "path": "mods/Summercraft-Forge-1.20.1-1.0.0.jar",
