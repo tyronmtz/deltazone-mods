@@ -41,6 +41,11 @@
       "sha1": "2be3e1d6f8a6de09377ca23e7e78b36e9c025bc7"
     },
     {
+      "path": "mods/craft_config-1.1.12+1.20.1-forge.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/craft_config-1.1.12%2B1.20.1-forge.jar",
+      "sha1": "b8845bb93dac44e12db275c85c8db0d568f7faaf"
+    },
+    {
       "path": "mods/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
       "sha1": "a8f6599957530576aa1d36a259fa44bfec5ad932"
