@@ -1,6 +1,31 @@
 {
   "files": [
     {
+      "path": "mods/architectury-9.2.14-forge.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/architectury-9.2.14-forge.jar",
+      "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4"
+    },
+    {
+      "path": "mods/bardecor-forge-1.0.0-mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/bardecor-forge-1.0.0-mc1.20.1.jar",
+      "sha1": "35910ec3fa65e97471305f07adb3b3a77482a2f3"
+    },
+    {
+      "path": "mods/cottagecoreliving-forge-1.20.1-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/cottagecoreliving-forge-1.20.1-1.0.0.jar",
+      "sha1": "2be3e1d6f8a6de09377ca23e7e78b36e9c025bc7"
+    },
+    {
+      "path": "mods/electronics-clutter-1.20.1-1.2.0.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/electronics-clutter-1.20.1-1.2.0.jar",
+      "sha1": "ef51721a1e63529a621a33a84f9b79837e1cb461"
+    },
+    {
+      "path": "mods/Fantoms-Island-Living-Decor-Forge-1.20.1-1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/Fantoms-Island-Living-Decor-Forge-1.20.1-1.0.2.jar",
+      "sha1": "3ae7233450ee0693e1f2e14fe17f98e480fe8811"
+    },
+    {
       "path": "mods/framework-forge-1.20.1-0.8.0.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/framework-forge-1.20.1-0.8.0.jar",
       "sha1": "27347879f8760a7bc0b4bd71977abc50e498811c"
@@ -11,9 +36,29 @@
       "sha1": "6865077c946e2f2ab1d7aa676904a5b0024f918b"
     },
     {
+      "path": "mods/gamefantom-sin-city-1.20.1-0.0.22.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/gamefantom-sin-city-1.20.1-0.0.22.jar",
+      "sha1": "d5841e75f2d9ba9a4e634693d41ff8421555cb8f"
+    },
+    {
+      "path": "mods/kaleidoscopetavern-1.2.0-forge+mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/kaleidoscopetavern-1.2.0-forge%2Bmc1.20.1.jar",
+      "sha1": "2e8f6370fb4acae9796705b6e84716c4a398b9c5"
+    },
+    {
       "path": "mods/MRPhone 2 0.9.4 beta.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/MRPhone%202%200.9.4%20beta.jar",
       "sha1": "f91299e7a29ec0c74a3c7583b187d9a46a902e1c"
+    },
+    {
+      "path": "mods/neoforma-forge-1.20.1-1.4.0.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/neoforma-forge-1.20.1-1.4.0.jar",
+      "sha1": "db4230e6a73ba6361c2994c9d4e36804f13ca67b"
+    },
+    {
+      "path": "mods/pooltable-forge-1.20.1-1.9.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/pooltable-forge-1.20.1-1.9.1.jar",
+      "sha1": "d3d6580cd24fbc78d70237ab6fe1e771544fda62"
     },
     {
       "path": "mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
@@ -21,9 +66,24 @@
       "sha1": "ffb68135b88bdbb25224378c76daf922c3f4c322"
     },
     {
+      "path": "mods/Summercraft-Forge-1.20.1-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/Summercraft-Forge-1.20.1-1.0.0.jar",
+      "sha1": "8a000c8ec8a7c8f8e665910b8c545827d90c3d33"
+    },
+    {
+      "path": "mods/tw-decorative-food-1.20.1-2.0.1-forge.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/tw-decorative-food-1.20.1-2.0.1-forge.jar",
+      "sha1": "5d244b5584174cd584900f959096e236c6850bf3"
+    },
+    {
       "path": "mods/voicechat-forge-1.20.1-2.6.28.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/voicechat-forge-1.20.1-2.6.28.jar",
       "sha1": "5ccd65d9bba9a7b1929b3fde704a89c653b7973c"
+    },
+    {
+      "path": "mods/yuushya-1.20.1-forge-2.3.0.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/yuushya-1.20.1-forge-2.3.0.jar",
+      "sha1": "4ac64e0368ea02a2271326bc41f421a31e6604a3"
     },
     {
       "path": "emotes/Ankha Dance (Dance) (Multiverse) (Animal Crossing).emotecraft",
