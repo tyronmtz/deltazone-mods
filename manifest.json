@@ -16,9 +16,9 @@
       "sha1": "2be3e1d6f8a6de09377ca23e7e78b36e9c025bc7"
     },
     {
-      "path": "mods/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
-      "sha1": "a8f6599957530576aa1d36a259fa44bfec5ad932"
+      "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/curios-forge-5.14.1%2B1.20.1.jar",
+      "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480"
     },
     {
       "path": "mods/ferritecore-6.0.1-forge.jar",
@@ -36,9 +36,24 @@
       "sha1": "6865077c946e2f2ab1d7aa676904a5b0024f918b"
     },
     {
+      "path": "mods/JustOutdoorStuffs-1.20.1-forge-v1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/JustOutdoorStuffs-1.20.1-forge-v1.0.2.jar",
+      "sha1": "e628b555ed05a71dc92ec6e24056661188f89cfa"
+    },
+    {
+      "path": "mods/kaleidoscopecookery-1.8.0-forge-mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/kaleidoscopecookery-1.8.0-forge-mc1.20.1.jar",
+      "sha1": "84f26856ecfe451247b3ae5173aed1cbb7f1b462"
+    },
+    {
       "path": "mods/kaleidoscopetavern-1.2.0-forge+mc1.20.1.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/kaleidoscopetavern-1.2.0-forge%2Bmc1.20.1.jar",
       "sha1": "2e8f6370fb4acae9796705b6e84716c4a398b9c5"
+    },
+    {
+      "path": "mods/letsdo-beachparty-forge-2.0.3.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/letsdo-beachparty-forge-2.0.3.jar",
+      "sha1": "7348f2a932c425a23c8950cb2956e11c32afb340"
     },
     {
       "path": "mods/modernfix-forge-5.29.2-mc1.20.1.jar",
@@ -84,16 +99,6 @@
       "path": "mods/voicechat-forge-1.20.1-2.6.28.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/voicechat-forge-1.20.1-2.6.28.jar",
       "sha1": "5ccd65d9bba9a7b1929b3fde704a89c653b7973c"
-    },
-    {
-      "path": "mods/waterframes-FORGE-mc1.20.1-v3.0.0-alpha.2.jar",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/waterframes-FORGE-mc1.20.1-v3.0.0-alpha.2.jar",
-      "sha1": "ac7659ecd56029703758db341f112ab9cb53a468"
-    },
-    {
-      "path": "mods/watermedia-3.0.4.jar",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/watermedia-3.0.4.jar",
-      "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27"
     },
     {
       "path": "emotes/Ankha Dance (Dance) (Multiverse) (Animal Crossing).emotecraft",
