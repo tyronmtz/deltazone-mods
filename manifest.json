@@ -51,6 +51,11 @@
       "sha1": "db4230e6a73ba6361c2994c9d4e36804f13ca67b"
     },
     {
+      "path": "mods/radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/radium-mc1.20.1-0.12.4%2Bgit.26c9d8e.jar",
+      "sha1": "f5f5f792473bb7b85ec221f75c5afb3740afb13a"
+    },
+    {
       "path": "mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
       "sha1": "ffb68135b88bdbb25224378c76daf922c3f4c322"
