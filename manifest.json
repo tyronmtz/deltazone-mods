@@ -201,6 +201,101 @@
       "sha1": "cba5dad19f3ffdff9910c1d8fc0daf4533389c9c"
     },
     {
+      "path": "config/fancymenu/customizablemenus.txt",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/customizablemenus.txt",
+      "sha1": "aae7a7381fc451ab13a168da68e237644eaace89"
+    },
+    {
+      "path": "config/fancymenu/customization/intro_layout.txt",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/customization/intro_layout.txt",
+      "sha1": "beb687b2fb6eca345c02ca6229a0dacf3567b75a"
+    },
+    {
+      "path": "config/fancymenu/customization/pause_screen_layout.txt",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/customization/pause_screen_layout.txt",
+      "sha1": "70ac43228622829aedf2bd9d733d0a64799a4646"
+    },
+    {
+      "path": "config/fancymenu/customization/title_screen_layout.txt",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/customization/title_screen_layout.txt",
+      "sha1": "23662103616e9350fdacc9437eb73009bc112451"
+    },
+    {
+      "path": "config/fancymenu/custom_gui_screens.txt",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/custom_gui_screens.txt",
+      "sha1": "a4c8ac71c575b48b8fb866e36ebbcb1c3ed400ca"
+    },
+    {
+      "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+      "sha1": "adc605cf794120522f34a402a4301baf4e59350d"
+    },
+    {
+      "path": "config/fancymenu/legacy_checklist.txt",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/legacy_checklist.txt",
+      "sha1": "f1569161a6ad24cc61b02dece317ea16e351ff1e"
+    },
+    {
+      "path": "config/fancymenu/options.txt",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/options.txt",
+      "sha1": "436a829e4c8f1c5b38a6707e7f941b28eb1653f5"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/cherry_blossom.json",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/ui_themes/cherry_blossom.json",
+      "sha1": "9a453a566f041ddbc39e17918acdac90f6eaed38"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/cozy_campfire.json",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/ui_themes/cozy_campfire.json",
+      "sha1": "e7fbd4e11f3e969d20d7c713e61fa6d6cedd077e"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/dark.json",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/ui_themes/dark.json",
+      "sha1": "50cf262abee1419409064d3f3cb08771eff71318"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/dark_high_contrast.json",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/ui_themes/dark_high_contrast.json",
+      "sha1": "9583fa877b286337557aae3429f91d66682091b7"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/light.json",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/ui_themes/light.json",
+      "sha1": "5b9e9bc9d4d683584c919bcdae3b75581ae42f60"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/light_high_contrast.json",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/ui_themes/light_high_contrast.json",
+      "sha1": "8a290f6e1a0bdf2be972878e1c134a0c31f4a069"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/pumpkin_soup.json",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/ui_themes/pumpkin_soup.json",
+      "sha1": "39c96a61bdeb936b151e38d0050b70abb78e3620"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/purple_void.json",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/ui_themes/purple_void.json",
+      "sha1": "9e38ca299adfe6ab2ad331c6adb80e26ff823da8"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/spooky_season.json",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/ui_themes/spooky_season.json",
+      "sha1": "9fa05d2794bdec26dee5224075c98bd7da9c1a0d"
+    },
+    {
+      "path": "config/fancymenu/user_variables.db",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/user_variables.db",
+      "sha1": "b41f9d7688944b0d96eaa089a5a5bb74af28d258"
+    },
+    {
+      "path": "config/fancymenu/video_element_controller_metas.json",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/video_element_controller_metas.json",
+      "sha1": "89e63da3e422186173735a2d17c0b2be429b6d7c"
+    },
+    {
       "path": "emotes/Ankha Dance (Dance) (Multiverse) (Animal Crossing).emotecraft",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/emotes/Ankha%20Dance%20(Dance)%20(Multiverse)%20(Animal%20Crossing).emotecraft",
       "sha1": "e6bb8d9418a3ac5647cebd1cbdf2918028b8f82c"
