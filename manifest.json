@@ -26,6 +26,11 @@
       "sha1": "2be3e1d6f8a6de09377ca23e7e78b36e9c025bc7"
     },
     {
+      "path": "mods/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
+      "sha1": "a8f6599957530576aa1d36a259fa44bfec5ad932"
+    },
+    {
       "path": "mods/curios-forge-5.14.1+1.20.1.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/curios-forge-5.14.1%2B1.20.1.jar",
       "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480"
@@ -134,6 +139,16 @@
       "path": "mods/voicechat-forge-1.20.1-2.6.28.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/voicechat-forge-1.20.1-2.6.28.jar",
       "sha1": "5ccd65d9bba9a7b1929b3fde704a89c653b7973c"
+    },
+    {
+      "path": "mods/waterframes-FORGE-mc1.20.1-v3.0.0-alpha.2.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/waterframes-FORGE-mc1.20.1-v3.0.0-alpha.2.jar",
+      "sha1": "ac7659ecd56029703758db341f112ab9cb53a468"
+    },
+    {
+      "path": "mods/watermedia-3.0.4.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/watermedia-3.0.4.jar",
+      "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27"
     },
     {
       "path": "mods/webdisplays-2.0.2-1.20.1.jar",
