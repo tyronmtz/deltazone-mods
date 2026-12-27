@@ -51,11 +51,6 @@
       "sha1": "2e8f6370fb4acae9796705b6e84716c4a398b9c5"
     },
     {
-      "path": "mods/letsdo-beachparty-forge-2.0.3.jar",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/letsdo-beachparty-forge-2.0.3.jar",
-      "sha1": "7348f2a932c425a23c8950cb2956e11c32afb340"
-    },
-    {
       "path": "mods/modernfix-forge-5.29.2-mc1.20.1.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/modernfix-forge-5.29.2-mc1.20.1.jar",
       "sha1": "aab1c2f3d4b67c8ac28690550038130d65001f13"
