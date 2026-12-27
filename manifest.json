@@ -11,6 +11,11 @@
       "sha1": "35910ec3fa65e97471305f07adb3b3a77482a2f3"
     },
     {
+      "path": "mods/camera-forge-1.20.1-1.0.20.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/camera-forge-1.20.1-1.0.20.jar",
+      "sha1": "f6f15a7c2cd66a7e702c2eacafb9b10b3e074d39"
+    },
+    {
       "path": "mods/cottagecoreliving-forge-1.20.1-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/cottagecoreliving-forge-1.20.1-1.0.0.jar",
       "sha1": "2be3e1d6f8a6de09377ca23e7e78b36e9c025bc7"
@@ -24,6 +29,11 @@
       "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/embeddium-0.3.31%2Bmc1.20.1.jar",
       "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f"
+    },
+    {
+      "path": "mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+      "sha1": "fcff067375cfe917cbf235218f49ceb58e598a5c"
     },
     {
       "path": "mods/ferritecore-6.0.1-forge.jar",
@@ -71,6 +81,16 @@
       "sha1": "f91299e7a29ec0c74a3c7583b187d9a46a902e1c"
     },
     {
+      "path": "mods/online-emotes-2.1.2-forge.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/online-emotes-2.1.2-forge.jar",
+      "sha1": "0e0a2dd06ed50f79dfaa384624685f818c2d4aa2"
+    },
+    {
+      "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar",
+      "sha1": "16808f94a41d45d8e986b4e4ea6b02ba57fa058a"
+    },
+    {
       "path": "mods/radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/radium-mc1.20.1-0.12.4%2Bgit.26c9d8e.jar",
       "sha1": "f5f5f792473bb7b85ec221f75c5afb3740afb13a"
@@ -79,6 +99,11 @@
       "path": "mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
       "sha1": "ffb68135b88bdbb25224378c76daf922c3f4c322"
+    },
+    {
+      "path": "mods/snatched-1.2.1-forge-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/snatched-1.2.1-forge-1.20.1.jar",
+      "sha1": "862a7dd1e39934058f0f8231a237ea567ab4e3ed"
     },
     {
       "path": "mods/starlight-1.1.2+forge.1cda73c.jar",
