@@ -31,11 +31,6 @@
       "sha1": "6865077c946e2f2ab1d7aa676904a5b0024f918b"
     },
     {
-      "path": "mods/gamefantom-sin-city-1.20.1-0.0.22.jar",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/gamefantom-sin-city-1.20.1-0.0.22.jar",
-      "sha1": "d5841e75f2d9ba9a4e634693d41ff8421555cb8f"
-    },
-    {
       "path": "mods/kaleidoscopetavern-1.2.0-forge+mc1.20.1.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/kaleidoscopetavern-1.2.0-forge%2Bmc1.20.1.jar",
       "sha1": "2e8f6370fb4acae9796705b6e84716c4a398b9c5"
@@ -49,11 +44,6 @@
       "path": "mods/neoforma-forge-1.20.1-1.4.0.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/neoforma-forge-1.20.1-1.4.0.jar",
       "sha1": "db4230e6a73ba6361c2994c9d4e36804f13ca67b"
-    },
-    {
-      "path": "mods/pooltable-forge-1.20.1-1.9.1.jar",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/pooltable-forge-1.20.1-1.9.1.jar",
-      "sha1": "d3d6580cd24fbc78d70237ab6fe1e771544fda62"
     },
     {
       "path": "mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
