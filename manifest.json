@@ -1,6 +1,11 @@
 {
   "files": [
     {
+      "path": "mods/amendments-1.20-2.2.6.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/amendments-1.20-2.2.6.jar",
+      "sha1": "dc79f8c5326b059c8f136765b4bca826147cf2d7"
+    },
+    {
       "path": "mods/architectury-9.2.14-forge.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/architectury-9.2.14-forge.jar",
       "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4"
