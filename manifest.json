@@ -16,11 +16,6 @@
       "sha1": "2be3e1d6f8a6de09377ca23e7e78b36e9c025bc7"
     },
     {
-      "path": "mods/electronics-clutter-1.20.1-1.2.0.jar",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/electronics-clutter-1.20.1-1.2.0.jar",
-      "sha1": "ef51721a1e63529a621a33a84f9b79837e1cb461"
-    },
-    {
       "path": "mods/framework-forge-1.20.1-0.8.0.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/framework-forge-1.20.1-0.8.0.jar",
       "sha1": "27347879f8760a7bc0b4bd71977abc50e498811c"
