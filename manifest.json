@@ -21,6 +21,11 @@
       "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480"
     },
     {
+      "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/embeddium-0.3.31%2Bmc1.20.1.jar",
+      "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f"
+    },
+    {
       "path": "mods/ferritecore-6.0.1-forge.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/ferritecore-6.0.1-forge.jar",
       "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba"
@@ -34,6 +39,11 @@
       "path": "mods/furnitury-4.0.1.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/furnitury-4.0.1.jar",
       "sha1": "6865077c946e2f2ab1d7aa676904a5b0024f918b"
+    },
+    {
+      "path": "mods/ImmediatelyFast-Forge-1.5.6-1.20.4.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/ImmediatelyFast-Forge-1.5.6-1.20.4.jar",
+      "sha1": "a26bba8e847880a7cfb11aafbd81b0aabd85f19d"
     },
     {
       "path": "mods/JustOutdoorStuffs-1.20.1-forge-v1.0.2.jar",
@@ -59,11 +69,6 @@
       "path": "mods/MRPhone 2 0.9.4 beta.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/MRPhone%202%200.9.4%20beta.jar",
       "sha1": "f91299e7a29ec0c74a3c7583b187d9a46a902e1c"
-    },
-    {
-      "path": "mods/neoforma-forge-1.20.1-1.4.0.jar",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/neoforma-forge-1.20.1-1.4.0.jar",
-      "sha1": "db4230e6a73ba6361c2994c9d4e36804f13ca67b"
     },
     {
       "path": "mods/radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
