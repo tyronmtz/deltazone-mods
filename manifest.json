@@ -211,6 +211,11 @@
       "sha1": "cca362c149570e3926aac82be199d66aaf94928a"
     },
     {
+      "path": "mods/tabletop_stuff-1.20.1-forge-0.1.0.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/tabletop_stuff-1.20.1-forge-0.1.0.jar",
+      "sha1": "dd56f669db1905a29e198dc7ab14f304a48d0253"
+    },
+    {
       "path": "mods/tw-decorative-food-1.20.1-2.0.1-forge.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/tw-decorative-food-1.20.1-2.0.1-forge.jar",
       "sha1": "5d244b5584174cd584900f959096e236c6850bf3"
