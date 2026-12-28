@@ -161,6 +161,11 @@
       "sha1": "7c30c5a80766e17fb43fe4626d41f8ffbf8155dc"
     },
     {
+      "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/oculus-mc1.20.1-1.8.0.jar",
+      "sha1": "984f774e71790deaec674c7587bd24e0711871b2"
+    },
+    {
       "path": "mods/online-emotes-2.1.2-forge.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/online-emotes-2.1.2-forge.jar",
       "sha1": "0e0a2dd06ed50f79dfaa384624685f818c2d4aa2"
