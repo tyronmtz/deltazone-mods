@@ -26,6 +26,11 @@
       "sha1": "137e043d07a52cbcdf56c284ffba29c162143939"
     },
     {
+      "path": "mods/blockandboard-forge-1.20.1-0.7.5.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/blockandboard-forge-1.20.1-0.7.5.jar",
+      "sha1": "70fb1ab408c237e47f2df97e746f53ddcaa4ec4a"
+    },
+    {
       "path": "mods/camera-forge-1.20.1-1.0.20.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/camera-forge-1.20.1-1.0.20.jar",
       "sha1": "f6f15a7c2cd66a7e702c2eacafb9b10b3e074d39"
@@ -211,9 +216,9 @@
       "sha1": "cca362c149570e3926aac82be199d66aaf94928a"
     },
     {
-      "path": "mods/tabletop_stuff-1.20.1-forge-0.1.0.jar",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/tabletop_stuff-1.20.1-forge-0.1.0.jar",
-      "sha1": "dd56f669db1905a29e198dc7ab14f304a48d0253"
+      "path": "mods/table_top_craft-1.20.1-6.1.2.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/table_top_craft-1.20.1-6.1.2.jar",
+      "sha1": "c833b6cc08573029670cee326cb684c2ba344818"
     },
     {
       "path": "mods/tw-decorative-food-1.20.1-2.0.1-forge.jar",
