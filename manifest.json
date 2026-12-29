@@ -206,6 +206,16 @@
       "sha1": "862a7dd1e39934058f0f8231a237ea567ab4e3ed"
     },
     {
+      "path": "mods/StageBox-Glow-Gear-1.0.0-Forge-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/StageBox-Glow-Gear-1.0.0-Forge-1.20.1.jar",
+      "sha1": "2fa9111fc442ec5d8f887ed3b2872ff9a1b52953"
+    },
+    {
+      "path": "mods/StageBox-Mod-1.3.0-Forge-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/StageBox-Mod-1.3.0-Forge-1.20.1.jar",
+      "sha1": "fb77218e63ddb7a99bd8c01e65b45529c9df5cee"
+    },
+    {
       "path": "mods/starlight-1.1.2+forge.1cda73c.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/starlight-1.1.2%2Bforge.1cda73c.jar",
       "sha1": "a915880c7834a0b0f9f300f0e3053deaa9a3205a"
