@@ -16,11 +16,6 @@
       "sha1": "35910ec3fa65e97471305f07adb3b3a77482a2f3"
     },
     {
-      "path": "mods/beatlamp-forge-1.20.1-1.2.3-rc.1.jar",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/beatlamp-forge-1.20.1-1.2.3-rc.1.jar",
-      "sha1": "cec13b2c32fbbcf3ef5541b542c07ccc781ba410"
-    },
-    {
       "path": "mods/bendy-lib-forge-4.0.0.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/bendy-lib-forge-4.0.0.jar",
       "sha1": "d1e77cc4534cecc753a7d2ba4e84dec412a55025"
@@ -278,12 +273,12 @@
     {
       "path": "config/fancymenu/customization/espera_layout.txt",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/customization/espera_layout.txt",
-      "sha1": "f04417e5a7716247807b21263c045e15255a9407"
+      "sha1": "5ee9aff0360d94ff311c48deb1919fc7784c3e0a"
     },
     {
       "path": "config/fancymenu/customization/intro_layout.txt",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/customization/intro_layout.txt",
-      "sha1": "1eb9a86c814080ca1f40cecaf29cea7d1e93973a"
+      "sha1": "7a126ca5dc080d863fc6861df4dd3496832bb02c"
     },
     {
       "path": "config/fancymenu/customization/pause_screen_layout.txt",
@@ -298,12 +293,12 @@
     {
       "path": "config/fancymenu/custom_gui_screens.txt",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/custom_gui_screens.txt",
-      "sha1": "3c40fbda1a45d6eec38cb0343f8b8ff2b1e4f7f1"
+      "sha1": "9ad131ea735fe624d79464e4b8e6c3d2d4d8592d"
     },
     {
       "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
-      "sha1": "adc605cf794120522f34a402a4301baf4e59350d"
+      "sha1": "a8003a531295bc72427451a474e17a01fceee51e"
     },
     {
       "path": "config/fancymenu/legacy_checklist.txt",
@@ -313,7 +308,12 @@
     {
       "path": "config/fancymenu/options.txt",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/options.txt",
-      "sha1": "72029ee365cc9817d4510552017db2798eb8583f"
+      "sha1": "9f7dfd146ca93aebf06550a20299250dbc4410b4"
+    },
+    {
+      "path": "config/fancymenu/profile.json",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/profile.json",
+      "sha1": "278e87b53f97ed4e9ec9cb408aae7af627caa881"
     },
     {
       "path": "config/fancymenu/ui_themes/cherry_blossom.json",
@@ -368,7 +368,7 @@
     {
       "path": "config/fancymenu/video_element_controller_metas.json",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/video_element_controller_metas.json",
-      "sha1": "89e63da3e422186173735a2d17c0b2be429b6d7c"
+      "sha1": "de2748346cf69b7e498a444f86d4d3aada1ba3ad"
     },
     {
       "path": "emotes/Ankha Dance (Dance) (Multiverse) (Animal Crossing).emotecraft",
