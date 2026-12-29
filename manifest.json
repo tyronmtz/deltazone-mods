@@ -16,6 +16,11 @@
       "sha1": "35910ec3fa65e97471305f07adb3b3a77482a2f3"
     },
     {
+      "path": "mods/beatlamp-forge-1.20.1-1.2.3-rc.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/beatlamp-forge-1.20.1-1.2.3-rc.1.jar",
+      "sha1": "cec13b2c32fbbcf3ef5541b542c07ccc781ba410"
+    },
+    {
       "path": "mods/bendy-lib-forge-4.0.0.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/bendy-lib-forge-4.0.0.jar",
       "sha1": "d1e77cc4534cecc753a7d2ba4e84dec412a55025"
@@ -209,11 +214,6 @@
       "path": "mods/StageBox-Glow-Gear-1.0.0-Forge-1.20.1.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/StageBox-Glow-Gear-1.0.0-Forge-1.20.1.jar",
       "sha1": "2fa9111fc442ec5d8f887ed3b2872ff9a1b52953"
-    },
-    {
-      "path": "mods/StageBox-Mod-1.3.0-Forge-1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/StageBox-Mod-1.3.0-Forge-1.20.1.jar",
-      "sha1": "fb77218e63ddb7a99bd8c01e65b45529c9df5cee"
     },
     {
       "path": "mods/starlight-1.1.2+forge.1cda73c.jar",
