@@ -2,13 +2,13 @@
 
 I:default_gui_scale = '-1';
 B:force_fullscreen = 'false';
-B:play_vanilla_menu_music = 'true';
+B:play_vanilla_menu_music = 'false';
 
 
 ##[customization]
 
 B:modpack_mode = 'false';
-B:show_customization_overlay = 'false';
+B:show_customization_overlay = 'true';
 B:advanced_customization_mode = 'false';
 
 
@@ -16,7 +16,7 @@ B:advanced_customization_mode = 'false';
 
 B:game_intro_fade_out = 'true';
 S:game_intro_sound_channel = 'master';
-S:preload_resources = '';
+S:preload_resources = '[source:web]https://raw.githubusercontent.com/tyronmtz/test.m3u/refs/heads/main/logo.png%!source_end!%[source:web]https://raw.githubusercontent.com/tyronmtz/test.m3u/refs/heads/main/fondo.jpg%!source_end!%';
 B:allow_game_intro_skip = 'true';
 S:game_intro_animation_name = '';
 F:game_intro_volume = '1.0';
@@ -28,9 +28,9 @@ B:game_intro_ignore_animation_loops = 'true';
 
 B:show_custom_window_icon = 'false';
 S:custom_window_icon_macos = '';
-S:custom_window_icon_32 = '';
-S:custom_window_title = '';
-S:custom_window_icon_16 = '';
+S:custom_window_icon_32 = '/config/fancymenu/assets/ico2.png';
+S:custom_window_title = 'Papu Launcher v1';
+S:custom_window_icon_16 = '/config/fancymenu/assets/ico.png';
 
 
 ##[global_customizations]
@@ -71,7 +71,7 @@ B:global_slider_label_underline_on_hover = 'false';
 B:global_slider_handle_nine_slice = 'false';
 I:global_button_background_nine_slice_border_left = '5';
 B:global_button_background_transparent = 'false';
-B:show_achievement_toasts = 'true';
+B:show_achievement_toasts = 'false';
 B:seamless_world_loading = 'false';
 F:global_button_click_sound_volume = '1.0';
 B:global_slider_background_transparent = 'false';

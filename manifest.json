@@ -251,29 +251,44 @@
       "sha1": "cba5dad19f3ffdff9910c1d8fc0daf4533389c9c"
     },
     {
+      "path": "config/fancymenu/assets/ico.png",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/assets/ico.png",
+      "sha1": "97ff2308c2863fdfb7afbb69e8402f97f6236f19"
+    },
+    {
+      "path": "config/fancymenu/assets/ico2.png",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/assets/ico2.png",
+      "sha1": "5678372f90053f1b50404f96fa32add16cce8dc1"
+    },
+    {
       "path": "config/fancymenu/customizablemenus.txt",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/customizablemenus.txt",
       "sha1": "aae7a7381fc451ab13a168da68e237644eaace89"
     },
     {
+      "path": "config/fancymenu/customization/espera_layout.txt",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/customization/espera_layout.txt",
+      "sha1": "f04417e5a7716247807b21263c045e15255a9407"
+    },
+    {
       "path": "config/fancymenu/customization/intro_layout.txt",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/customization/intro_layout.txt",
-      "sha1": "beb687b2fb6eca345c02ca6229a0dacf3567b75a"
+      "sha1": "1eb9a86c814080ca1f40cecaf29cea7d1e93973a"
     },
     {
       "path": "config/fancymenu/customization/pause_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/customization/pause_screen_layout.txt",
-      "sha1": "70ac43228622829aedf2bd9d733d0a64799a4646"
+      "sha1": "22769f63f254cc48f92c96e80acd0c4e19c34d84"
     },
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha1": "23662103616e9350fdacc9437eb73009bc112451"
+      "sha1": "c7b78b0dd68bf95c3a05be5e26a8b27d146f17d5"
     },
     {
       "path": "config/fancymenu/custom_gui_screens.txt",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/custom_gui_screens.txt",
-      "sha1": "a4c8ac71c575b48b8fb866e36ebbcb1c3ed400ca"
+      "sha1": "3c40fbda1a45d6eec38cb0343f8b8ff2b1e4f7f1"
     },
     {
       "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
@@ -288,7 +303,7 @@
     {
       "path": "config/fancymenu/options.txt",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/config/fancymenu/options.txt",
-      "sha1": "07ddc7010d24a4c60e9363ca5f8781d960fbd4b5"
+      "sha1": "0973e8fcc7a52757205049b63a3023be27d1f25f"
     },
     {
       "path": "config/fancymenu/ui_themes/cherry_blossom.json",
