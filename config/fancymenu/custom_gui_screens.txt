@@ -5,7 +5,7 @@ overridden_screens {
 
 custom_gui {
   identifier = espera
-  title = espera
+  title = 
   allow_esc = false
   transparent_world_background = false
   transparent_world_background_overlay = true
@@ -17,8 +17,8 @@ custom_gui {
 custom_gui {
   identifier = intro
   title = 
-  allow_esc = true
-  transparent_world_background = true
+  allow_esc = false
+  transparent_world_background = false
   transparent_world_background_overlay = true
   pause_game = true
   popup_mode = false
