@@ -1,0 +1,7 @@
+#Wed Dec 30 10:57:43 CST 2026
+taaEnabled=false
+motionblurToggle=false
+bloomEnabled=false
+transparencyBlurEnabled=false
+imageSharpenEnabled=false
+vignetteEnabled=false
