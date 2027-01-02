@@ -11,6 +11,11 @@
       "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4"
     },
     {
+      "path": "mods/azurelib-neo-1.20.1-3.2.19.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/azurelib-neo-1.20.1-3.2.19.jar",
+      "sha1": "045c72772af6e769feab64fd972ffa9dea13f9e6"
+    },
+    {
       "path": "mods/bardecor-forge-1.0.0-mc1.20.1.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/bardecor-forge-1.0.0-mc1.20.1.jar",
       "sha1": "35910ec3fa65e97471305f07adb3b3a77482a2f3"
@@ -166,9 +171,24 @@
       "sha1": "7c30c5a80766e17fb43fe4626d41f8ffbf8155dc"
     },
     {
+      "path": "mods/obsidia_core-forge-1.3.0-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/obsidia_core-forge-1.3.0-1.20.1.jar",
+      "sha1": "57e24aad1e8d09ddffbf2a0ef8a0a589208bf8ea"
+    },
+    {
+      "path": "mods/obsidia_torture-forge-1.2.0-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/obsidia_torture-forge-1.2.0-1.20.1.jar",
+      "sha1": "2e3bcfb9ea37b2f9369cad442f21ca685691590b"
+    },
+    {
       "path": "mods/oculus-mc1.20.1-1.8.0.jar",
       "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/oculus-mc1.20.1-1.8.0.jar",
       "sha1": "984f774e71790deaec674c7587bd24e0711871b2"
+    },
+    {
+      "path": "mods/ok_zoomer-forge-5.4.0-beta.9.jar",
+      "url": "https://raw.githubusercontent.com/tyronmtz/deltazone-mods/main/mods/ok_zoomer-forge-5.4.0-beta.9.jar",
+      "sha1": "68578eb7a2bb2f7c1eba041d67e558ebe5e63414"
     },
     {
       "path": "mods/online-emotes-2.1.2-forge.jar",
